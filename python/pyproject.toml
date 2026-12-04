@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apiforcar-client"
+version = "0.1.0"
+description = "apiforcar client — used-car listings from many countries as one JSON API. Search one market or every market by make, model, fuel, year, mileage and price."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Shend Llapashtica" }]
+keywords = [
+    "apiforcar",
+    "used-cars",
+    "car-listings",
+    "car-data",
+    "car-api",
+    "vehicle-data",
+    "automotive",
+    "openapi",
+    "rest-api",
+    "json",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.apiforcar.com"
+Documentation = "https://www.apiforcar.com/docs"
+Repository = "https://github.com/ShendLlapashtica/apiforcar-client"
+Issues = "https://github.com/ShendLlapashtica/apiforcar-client/issues"
+
+[tool.setuptools]
+packages = ["apiforcar_client"]
+
+[tool.setuptools.package-data]
+apiforcar_client = ["py.typed"]

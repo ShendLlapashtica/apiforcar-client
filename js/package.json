@@ -1,0 +1,57 @@
+{
+  "name": "apiforcar-client",
+  "version": "0.1.0",
+  "description": "apiforcar client — used-car listings from many countries as one JSON API. Search one market or every market by make, model, fuel, year, mileage and price.",
+  "keywords": [
+    "apiforcar",
+    "used-cars",
+    "car-listings",
+    "car-data",
+    "car-api",
+    "vehicle-data",
+    "automotive",
+    "openapi",
+    "rest-api",
+    "json",
+    "api-client"
+  ],
+  "homepage": "https://www.apiforcar.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShendLlapashtica/apiforcar-client.git",
+    "directory": "js"
+  },
+  "bugs": {
+    "url": "https://github.com/ShendLlapashtica/apiforcar-client/issues"
+  },
+  "license": "MIT",
+  "author": "Shend Llapashtica",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test test/client.test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^5.6.3"
+  }
+}
