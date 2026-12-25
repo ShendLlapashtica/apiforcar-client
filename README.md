@@ -5,8 +5,12 @@ Small TypeScript and Python clients for the **[apiforcar](https://www.apiforcar.
 A thin wrapper: one method per endpoint, typed from the published OpenAPI document. It does not cache, retry or hide anything.
 
 ```bash
-npm install apiforcar-client
-pip install apiforcar-client
+git clone https://github.com/ShendLlapashtica/apiforcar-client
+(cd apiforcar-client/js && npm install && npm run build)
+npm install ./apiforcar-client/js
+
+# Python
+pip install "git+https://github.com/ShendLlapashtica/apiforcar-client#subdirectory=python"
 ```
 
 - **Docs** — https://www.apiforcar.com/docs
@@ -23,22 +27,24 @@ The list of countries changes; see [/coverage](https://www.apiforcar.com/coverag
 **TypeScript / JavaScript** — Node 18 or newer (it uses the built-in `fetch`). ESM, zero runtime dependencies.
 
 ```bash
-npm install apiforcar-client
+git clone https://github.com/ShendLlapashtica/apiforcar-client
+(cd apiforcar-client/js && npm install && npm run build)
+npm install ./apiforcar-client/js
 ```
 
 **Python** — Python 3.8 or newer. Standard library only; installing it pulls in nothing else.
 
 ```bash
-pip install apiforcar-client
+pip install "git+https://github.com/ShendLlapashtica/apiforcar-client#subdirectory=python"
 ```
 
 ## Keys and the free tier
 
 **The free tier is 100 requests a day.** Past the daily allowance the API answers `429` until midnight UTC.
 
-The API reads your key from the `x-api-key` header. Keys are issued by a person, not by a form: ask at [apiforcar.com/contact](https://www.apiforcar.com/contact). Pass the key to the client and it sends the header for you; keep it in an environment variable, not in your code.
+The API reads your key from the `x-api-key` header. Get a free key at [apiforcar.com/get-key](https://www.apiforcar.com/get-key): enter your email, no card needed, and it is mailed to you. Pass the key to the client and it sends the header for you; keep it in an environment variable, not in your code.
 
-A search is cached for at most 10 minutes, so asking the same thing twice in a row will not give you newer cars.
+Searches are briefly cached, so asking the same thing twice in a row may not give you newer cars. `fetchedAt` is the time the answer was read.
 
 ## Quick start
 
@@ -297,6 +303,13 @@ cd python && python -m unittest discover -s tests
 ```
 
 Tests run against a stubbed transport — no key and no network needed.
+
+## Links
+
+- API, docs and free key: [apiforcar.com](https://www.apiforcar.com)
+- Made by [Shega](https://shega.dev/) · [Shend Llapashtica](https://github.com/ShendLlapashtica)
+
+If this saves you time, a star helps other developers find it. Bugs and missing markets: [open an issue](https://github.com/ShendLlapashtica/apiforcar-client/issues).
 
 ## License
 
