@@ -5,7 +5,7 @@ Python client for the **[apiforcar](https://www.apiforcar.com)** used-car listin
 A thin wrapper: one method per endpoint, named after the published OpenAPI document. It does not cache, retry or hide anything.
 
 ```bash
-pip install apiforcar-client
+pip install "git+https://github.com/ShendLlapashtica/apiforcar-client#subdirectory=python"
 ```
 
 **Standard library only** — installing it pulls in nothing else. Python 3.8+.
@@ -16,7 +16,7 @@ The list of countries changes; see [/coverage](https://www.apiforcar.com/coverag
 
 **The free tier is 100 requests a day.** Past the daily allowance the API answers `429` until midnight UTC.
 
-The API reads your key from the `x-api-key` header. Keys are issued by a person: ask at [apiforcar.com/contact](https://www.apiforcar.com/contact). Pass the key to `ApiForCar(...)` and the client sends the header for you.
+The API reads your key from the `x-api-key` header. Get a free key at [apiforcar.com/get-key](https://www.apiforcar.com/get-key): enter your email, no card needed, and it is mailed to you. Pass the key to `ApiForCar(...)` and the client sends the header for you.
 
 ## Quick start
 
